@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xray 配置生成器</title>
+<meta name="description" content="在浏览器里填写表单生成 Xray-core 的 config.json，支持全部协议、传输、路由与分享链接，密钥本地生成。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2322262d'/%3E%3Cpath d='M9 9l14 14M23 9L9 23' stroke='%23f2b84b' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-name">Xray Config Studio</div>
+    <div class="brand-sub" data-i18n>全功能 Xray-core 配置生成器</div>
+  </div>
+  <div class="top-controls">
+    <div class="seg" id="dialect" data-i18n-title="输出字段风格">
+      <button type="button" data-v="new" data-i18n>最新文档</button>
+      <button type="button" data-v="classic" data-i18n>经典兼容</button>
+    </div>
+    <label class="host-input" data-i18n-title="生成分享链接/客户端配置时使用的服务器地址">
+      <span data-i18n>服务器地址</span>
+      <input id="host" autocomplete="off" data-i18n-ph="域名或 IP" placeholder="域名或 IP" spellcheck="false">
+    </label>
+  </div>
+  <div class="top-actions">
+    <div class="seg" id="lang" title="Language / 语言">
+      <button type="button" data-v="zh" lang="zh-CN">中</button>
+      <button type="button" data-v="en" lang="en">EN</button>
+    </div>
+    <button type="button" class="btn ghost" id="btn-copy" data-i18n>复制 JSON</button>
+    <button type="button" class="btn primary" id="btn-download" data-i18n>下载 config.json</button>
+    <button type="button" class="btn ghost" id="btn-toggle-preview" aria-pressed="true" data-i18n-title="显示/隐藏预览" title="显示/隐藏预览" data-i18n>预览</button>
+  </div>
+</header>
+
+<div class="app">
+  <nav class="sidenav" id="nav"></nav>
+  <main class="editor" id="editor"></main>
+  <aside class="preview" id="preview">
+    <div class="pv-head">
+      <div class="seg small" id="pv-mode">
+        <button type="button" data-v="full" data-i18n>完整配置</button>
+        <button type="button" data-v="item" data-i18n>当前项</button>
+        <button type="button" data-v="issues"><span data-i18n>检查</span> <span class="badge" id="issue-count">0</span></button>
+      </div>
+      <div class="pv-meta" id="pv-meta"></div>
+    </div>
+    <div class="pv-body">
+      <pre id="pv-code" class="code"></pre>
+      <div id="pv-issues" class="issues hidden"></div>
+    </div>
+  </aside>
+</div>
+<div id="toast" class="toast"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/i18n-en.js"></script>
+<script src="js/util.js"></script>
+<script src="js/crypto.js"></script>
+<script src="js/qr.js"></script>
+<script src="js/schema.js"></script>
+<script src="js/form.js"></script>
+<script src="js/dialect.js"></script>
+<script src="js/links.js"></script>
+<script src="js/templates.js"></script>
+<script src="js/validate.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
