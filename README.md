@@ -6,6 +6,8 @@
 
 纯静态页面，没有后端，也不需要构建：下载后双击 `index.html` 就能用，所有密钥都在本地生成。
 
+**在线使用：<https://hassyliu.github.io/xray-config-studio/>**
+
 ![Xray Config Studio 中文界面](docs/screenshot-zh.png)
 
 ## 功能
@@ -41,7 +43,11 @@
 
 ## 使用
 
-### 直接打开
+### 在线使用
+
+打开 <https://hassyliu.github.io/xray-config-studio/> 即可，无需安装。页面由 GitHub Pages 托管，配置和密钥仍然只在你的浏览器里生成和保存。
+
+### 本地使用
 
 ```bash
 git clone https://github.com/hassyliu/xray-config-studio.git
@@ -112,6 +118,8 @@ A full-featured config generator for [Xray-core](https://github.com/XTLS/Xray-co
 
 It is a static page with no backend and no build step: open `index.html` and it works. All keys are generated locally.
 
+**Try it online: <https://hassyliu.github.io/xray-config-studio/>**
+
 ![Xray Config Studio in English](docs/screenshot-en.png)
 
 ### Features
@@ -132,6 +140,8 @@ It is a static page with no backend and no build step: open `index.html` and it 
 - **Chinese / English UI**, switched in the top-right corner
 
 ### Usage
+
+Use it online at <https://hassyliu.github.io/xray-config-studio/> (hosted on GitHub Pages; your config and keys still never leave your browser), or run it locally:
 
 ```bash
 git clone https://github.com/hassyliu/xray-config-studio.git
