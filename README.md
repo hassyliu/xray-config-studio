@@ -100,6 +100,10 @@ js/app.js        应用主体
 
 生成的配置请以所用 Xray-core 版本的官方文档为准。部分字段（如 XDrive、MASQUE、FinalMask、Hysteria 传输）只有较新版本支持，旧版本请切换到「经典兼容」风格并留意检查结果。
 
+## 许可证
+
+[MIT](LICENSE)
+
 ---
 
 ## English
@@ -138,3 +142,7 @@ Open `index.html` in a browser, or serve the folder from any static host. Pick a
 Everything stays in your browser's localStorage. The only external request is for Google Fonts, which falls back to system fonts when unavailable; remove the three font `<link>` lines in `index.html` to skip it.
 
 Always check the generated config against the docs for your Xray-core version. Some fields (XDrive, MASQUE, FinalMask, the Hysteria transport) need a recent version; for older ones, use the Classic style and watch the Checks panel.
+
+### License
+
+[MIT](LICENSE)
